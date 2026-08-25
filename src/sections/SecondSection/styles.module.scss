@@ -8,6 +8,23 @@
     li {
         list-style: none;
         color:white;
+        position: relative;
+
+        .line {
+            position: absolute;
+            left: 50%;
+            bottom: -8px;
+            transform: translateX(-50%);
+            height: 3px;
+            background: green;
+            width: 20px;
+            border-radius: 2px;
+            opacity: 0;
+            transition: opacity .3s;
+            &.visible {
+                opacity: 1;
+            }
+        }
     }
     section {
         padding:16px;
